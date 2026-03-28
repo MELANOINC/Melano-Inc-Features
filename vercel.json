@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install && (npm ci --prefix v0-melano-inc-features || npm install --prefix v0-melano-inc-features)",
+  "buildCommand": "npm run build --prefix v0-melano-inc-features",
+  "outputDirectory": "v0-melano-inc-features/.next",
+  "framework": "nextjs"
+}
