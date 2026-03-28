@@ -1,14 +1,23 @@
 {
   "scripts": {
+    "predev": "node scripts/check-v0-app.cjs",
+    "prestart": "node scripts/check-v0-app.cjs",
+    "prebuild": "node scripts/check-v0-app.cjs",
+    "prelint": "node scripts/check-v0-app.cjs",
+    "pretest": "node scripts/check-v0-app.cjs",
     "dev": "npm --prefix \"v0-melano-inc-features\" run dev",
+    "dev:3001": "npm --prefix \"v0-melano-inc-features\" run dev:3001",
     "start": "npm --prefix \"v0-melano-inc-features\" run start",
+    "start:3001": "npm --prefix \"v0-melano-inc-features\" run start:3001",
     "build": "npm --prefix \"v0-melano-inc-features\" run build",
     "lint": "npm --prefix \"v0-melano-inc-features\" run lint",
-    "test": "npm --prefix \"v0-melano-inc-features\" run test"
+    "test": "npm --prefix \"v0-melano-inc-features\" run test",
+    "vercel:prod": "npm --prefix \"v0-melano-inc-features\" run vercel:prod"
   },
   "dependencies": {
     "botid": "^1.5.11",
     "docker": "^0.2.14",
-    "mongodb": "^7.1.0"
+    "mongodb": "^7.1.0",
+    "next": "^14.2.0"
   }
 }
